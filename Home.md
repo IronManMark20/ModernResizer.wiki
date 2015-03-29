@@ -30,4 +30,4 @@ The command line arguments are the following:<br>
 </pre>
  2> With the user interface. Just double click the program, or run "ResizeStart" in  the folder containing the program.
 
-###This page is CC-BY-NC-SA ©Ethan Smith
+####This page is CC-BY-NC-SA ©Ethan Smith
